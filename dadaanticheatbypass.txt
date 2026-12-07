@@ -42,6 +42,7 @@ task.spawn(function()
     local ok, err = pcall(function() bac:Destroy() end)
     if not ok then warn("DaDa: could not remove ReplicatedStorage.Remotes.BAC: " .. tostring(err)) end
 end)
+(тут анти чит для другово кодера)
 local diagnosticGui,diagnosticText
 local finished=false
 local function showStatus(message,isError)
